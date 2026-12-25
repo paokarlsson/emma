@@ -25,6 +25,13 @@ Under **Slå upp** finns alla ord och begrepp i en sökbar ordlista. Under
 **Källor** står alla källor, hur många kort som bygger på dem och hur mycket av
 källan som är läst.
 
+## Kunskapsbanken
+
+Allt underlag ligger i [docs/kunskapsbank.md](docs/kunskapsbank.md): 225 fakta,
+57 missuppfattningar, ordlistan, källorna och upplägget för filmserien
+*Gun, 82*. Korten är ett urval därifrån. Filen är fristående, så ändringar i den
+följer inte med till appen.
+
 ## När korten kommer igen
 
 Schemat är detsamma som i pluggkorten i
