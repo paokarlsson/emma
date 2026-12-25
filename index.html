@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c3adff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#33264f" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Pluggkort i omvårdnad: ordlista, definitioner och sant eller falskt, med källa till varje svar.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Pluggkort">
+  <title>Pluggkort omvårdnad</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preload" href="fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+<main>
+  <header class="topp">
+    <h1>Pluggkort omvårdnad</h1>
+    <nav class="flikar" aria-label="Vyer">
+      <button type="button" id="f-plugga" aria-current="page">Plugga</button>
+      <button type="button" id="f-sla">Slå upp</button>
+      <button type="button" id="f-kallor">Källor</button>
+    </nav>
+  </header>
+
+  <p id="laddar">Laddar korten …</p>
+  <noscript>Pluggkorten behöver JavaScript.</noscript>
+
+  <section id="hem" hidden>
+    <div class="typer" id="typer"></div>
+    <div class="start">
+      <p class="fet" id="lage"></p>
+      <div class="matare" id="matare" role="img" aria-label="Framsteg"><i></i></div>
+      <button type="button" class="btn" id="borja">Börja plugga</button>
+    </div>
+    <div>
+      <h2 class="rubrik">Ämnen</h2>
+      <div class="amnen" id="amnen"></div>
+    </div>
+    <div class="fot liten">
+      <p>Koncept för självstudier. Korten är inte granskade av vården. På jobbet gäller alltid arbetsplatsens rutiner.</p>
+      <button type="button" class="btn vit" id="nolla">Börja om från noll</button>
+    </div>
+  </section>
+
+  <section id="plugg" hidden>
+    <div class="rad isar"><button type="button" class="btn vit" id="till-hem">Tillbaka</button><span class="fet" id="rakna"></span></div>
+    <article class="papper kort" id="kort" data-typ="ord"></article>
+    <div class="rad"><button type="button" class="btn vit" id="vetinte">Vet inte</button><button type="button" class="btn hoger" id="nasta" hidden>Nästa</button></div>
+  </section>
+
+  <section id="paus" class="papper" hidden></section>
+
+  <section id="sla" hidden>
+    <label class="fet" for="sok">Sök bland alla ord och begrepp</label>
+    <input id="sok" type="search" autocomplete="off" placeholder="Till exempel ortopné">
+    <div class="papper lista"><dl id="ordlista"></dl><p id="tomt" hidden>Inget ord matchar sökningen.</p></div>
+  </section>
+
+  <section id="kallor" hidden>
+    <p>Varje kort bygger på en källa. Texten är omskriven i egna ord. ”Utdrag” betyder att bara en del av sidan är läst, så kontrollera gärna de korten extra noga.</p>
+    <div class="papper lista"><dl id="kallista"></dl></div>
+  </section>
+</main>
+</body>
+</html>
